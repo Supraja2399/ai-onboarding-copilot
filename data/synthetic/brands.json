@@ -1,0 +1,60 @@
+[
+  {
+    "brand_id": "BR-1001",
+    "brand_name": "GlowWell Health",
+    "legal_entity": "GlowWell Health LLC",
+    "contact": "ops@glowwell.example",
+    "clinical_lead": "Dr. Ana Ferreira",
+    "pharmacy_preference": "Northgate Rx",
+    "payment_method": "card",
+    "catalog_skus": 12,
+    "status": "submitted",
+    "intake_sections": [
+      "brand",
+      "tax",
+      "contact",
+      "catalog",
+      "payment",
+      "pharmacy",
+      "clinical_lead"
+    ]
+  },
+  {
+    "brand_id": "BR-1002",
+    "brand_name": "VitalBloom",
+    "legal_entity": "VitalBloom Inc",
+    "contact": "hello@vitalbloom.example",
+    "clinical_lead": null,
+    "pharmacy_preference": null,
+    "payment_method": "card",
+    "catalog_skus": 8,
+    "status": "submitted",
+    "intake_sections": [
+      "brand",
+      "tax",
+      "contact",
+      "catalog",
+      "payment"
+    ]
+  },
+  {
+    "brand_id": "BR-1003",
+    "brand_name": "ClearSkin Co",
+    "legal_entity": "ClearSkin Co LLC",
+    "contact": "team@clearskin.example",
+    "clinical_lead": "Dr. Marcus Webb",
+    "pharmacy_preference": "Harbor Pharmacy",
+    "payment_method": "card",
+    "catalog_skus": 5,
+    "status": "submitted",
+    "intake_sections": [
+      "brand",
+      "tax",
+      "contact",
+      "catalog",
+      "payment",
+      "pharmacy",
+      "clinical_lead"
+    ]
+  }
+]

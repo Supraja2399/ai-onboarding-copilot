@@ -1,0 +1,41 @@
+[
+  {
+    "name": "Northgate Rx",
+    "states": [
+      "NY",
+      "NJ",
+      "PA",
+      "CT",
+      "MA"
+    ],
+    "dea_registered": true,
+    "cold_chain_certified": true,
+    "type": "national_fallback"
+  },
+  {
+    "name": "Harbor Pharmacy",
+    "states": [
+      "CA",
+      "OR",
+      "WA",
+      "NV",
+      "AZ"
+    ],
+    "dea_registered": true,
+    "cold_chain_certified": false,
+    "type": "regional"
+  },
+  {
+    "name": "Sunline Rx",
+    "states": [
+      "TX",
+      "FL",
+      "GA",
+      "NC",
+      "OH"
+    ],
+    "dea_registered": false,
+    "cold_chain_certified": true,
+    "type": "regional"
+  }
+]

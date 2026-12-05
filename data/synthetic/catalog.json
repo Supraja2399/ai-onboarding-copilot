@@ -1,0 +1,76 @@
+[
+  {
+    "sku": "GW-001",
+    "brand_id": "BR-1001",
+    "name": "Vitamin C Serum",
+    "category": "skincare",
+    "price_usd": 42,
+    "fulfillment": "standard",
+    "prescription": false
+  },
+  {
+    "sku": "GW-002",
+    "brand_id": "BR-1001",
+    "name": "Retinol Night Cream",
+    "category": "skincare",
+    "price_usd": 58,
+    "fulfillment": "standard",
+    "prescription": false
+  },
+  {
+    "sku": "GW-003",
+    "brand_id": "BR-1001",
+    "name": "Hair Growth Gummies",
+    "category": "haircare",
+    "price_usd": 29,
+    "fulfillment": "standard",
+    "prescription": false
+  },
+  {
+    "sku": "GW-004",
+    "brand_id": "BR-1001",
+    "name": "Daily Multivitamin",
+    "category": "supplements",
+    "price_usd": 24,
+    "fulfillment": "standard",
+    "prescription": false
+  },
+  {
+    "sku": "GW-005",
+    "brand_id": "BR-1001",
+    "name": "Prescription Acne Treatment",
+    "category": "skincare",
+    "price_usd": 65,
+    "fulfillment": "pharmacy",
+    "prescription": true,
+    "protocol": "ACNE-PROTO-01"
+  },
+  {
+    "sku": "GW-006",
+    "brand_id": "BR-1001",
+    "name": "Weight Management Plan",
+    "category": "weight management",
+    "price_usd": 89,
+    "fulfillment": "pharmacy",
+    "prescription": true,
+    "protocol": "WM-PROTO-01"
+  },
+  {
+    "sku": "VB-001",
+    "brand_id": "BR-1002",
+    "name": "Sleep Support Capsules",
+    "category": "supplements",
+    "price_usd": 19,
+    "fulfillment": "standard",
+    "prescription": false
+  },
+  {
+    "sku": "CS-001",
+    "brand_id": "BR-1003",
+    "name": "Gentle Cleanser",
+    "category": "skincare",
+    "price_usd": 18,
+    "fulfillment": "standard",
+    "prescription": false
+  }
+]
