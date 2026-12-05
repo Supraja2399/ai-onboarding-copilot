@@ -1,17 +1,5 @@
 # AI Onboarding Copilot — White-Label Telehealth Merchant Onboarding Simulation
 
-Proof project for the **Bask Health — Forward Deployed Engineer, AI & Automation (Remote)**
-application, verified live Nov 26, 2026 on Bask Health's Workable portal:
-https://apply.workable.com/bask-health-1/j/DD9708034D
-
-> **SIMULATION — read this first.** This repo automates the *pattern* of
-> merchant onboarding on a white-label telehealth platform using synthetic
-> data. There is no Bask Health account, no real brand, no real payment
-> processor, and no real pharmacy involved. Nothing in this repo is a Bask
-> Health deployment, and nothing in it claims Bask Health production
-> experience. The platform, the brands, the clinicians, the catalog, and
-> the pharmacies are all fictional.
-
 ## What it is
 
 A new direct-to-consumer telehealth brand submits an intake packet
@@ -64,6 +52,20 @@ Router -> Retriever -> Planner -> Verifier -> HumanGate
 Allowlisted tools only (`tools.py`): `validate_intake` (read-only),
 `configure_catalog` (gated), `route_pharmacy` (gated), `request_approval`
 (gated). Any other tool name is rejected.
+
+## Background
+
+Proof project for the **Bask Health — Forward Deployed Engineer, AI & Automation (Remote)**
+application, verified live Nov 26, 2026 on Bask Health's Workable portal:
+https://apply.workable.com/bask-health-1/j/DD9708034D
+
+> **SIMULATION — read this first.** This repo automates the *pattern* of
+> merchant onboarding on a white-label telehealth platform using synthetic
+> data. There is no Bask Health account, no real brand, no real payment
+> processor, and no real pharmacy involved. Nothing in this repo is a Bask
+> Health deployment, and nothing in it claims Bask Health production
+> experience. The platform, the brands, the clinicians, the catalog, and
+> the pharmacies are all fictional.
 
 ## Verified numbers (re-run from scratch, Nov 26, 2026)
 
